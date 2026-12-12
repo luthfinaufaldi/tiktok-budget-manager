@@ -1,0 +1,15 @@
+market,campaign_id,campaign_name,daily_budget,spend_7d,conversions_7d,revenue_7d,days_active
+SG,DEMO-SG-001,SG_Prospecting_Android_Video_EN,150,1020,41,4590,45
+SG,DEMO-SG-002,SG_Retargeting_iOS_Video_EN,80,548,22,1918,60
+SG,DEMO-SG-003,SG_Prospecting_iOS_Static_EN,120,600,24,2520,30
+SG,DEMO-SG-004,SG_Broad_Android_Video_EN,60,410,15,861,21
+SG,DEMO-SG-005,SG_Interest_Android_Video_EN,50,330,0,0,9
+MY,DEMO-MY-001,MY_Prospecting_Android_Video_MS,200,1385,88,3601,90
+MY,DEMO-MY-002,MY_Retargeting_Android_Dynamic_MS,40,275,19,1100,40
+MY,DEMO-MY-003,MY_Prospecting_iOS_Video_EN,22,150,6,150,18
+MY,DEMO-MY-004,MY_Lookalike_Android_Video_MS,30,205,3,102.5,14
+MY,DEMO-MY-005,MY_NewCreative_Android_Video_MS,50,90,2,160,2
+VN,DEMO-VN-001,VN_Prospecting_Android_Video_VI,100,690,120,2001,75
+VN,DEMO-VN-002,VN_Retargeting_iOS_Video_VI,35,238,30,380.8,33
+VN,DEMO-VN-003,VN_Interest_iOS_Static_VI,20,40,2,70,12
+VN,DEMO-VN-004,VN_Broad_Android_Video_VI,20,139,9,208.5,25
